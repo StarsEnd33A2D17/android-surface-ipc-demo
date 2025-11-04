@@ -21,3 +21,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "SurfaceServicePlayerDemo"
 include(":app")
+include(":player")
