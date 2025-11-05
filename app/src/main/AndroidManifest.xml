@@ -16,13 +16,25 @@
         android:theme="@style/Theme.SurfaceServicePlayerDemo">
 
         <activity
-            android:name=".MainActivity"
+            android:name=".LauncherActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".RemotePlayerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LocalPlayerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DualPlayerActivity"
+            android:exported="false" />
 
     </application>
 

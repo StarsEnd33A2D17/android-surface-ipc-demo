@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Surface Service Player Demo"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="48dp" />
+
+    <Button
+        android:id="@+id/btnRemotePlayer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="跨进程Service播放器"
+        android:textSize="18sp"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnLocalPlayer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="本地播放器"
+        android:textSize="18sp"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnDualPlayer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="双播放器同屏"
+        android:textSize="18sp"
+        android:padding="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="纯净版本 - 用于Perfetto分析"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginTop="48dp" />
+
+</LinearLayout>
+
